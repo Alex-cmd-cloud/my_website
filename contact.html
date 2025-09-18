@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Me</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f7f7f7;
+      padding: 40px;
+    }
+
+    .contact-section {
+      max-width: 900px;
+      margin: auto;
+      background: #fff;
+      padding: 40px;
+      border-radius: 8px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .contact-section h2 {
+      text-align: center;
+      font-size: 2rem;
+      margin-bottom: 30px;
+      color: #333;
+    }
+
+    .contact-info {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+
+    .info-box {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      background: #f4f4f4;
+      padding: 15px;
+      border-radius: 6px;
+      transition: 0.3s;
+    }
+
+    .info-box:hover {
+      background: #eaeaea;
+    }
+
+    .info-box i {
+      font-size: 22px;
+      color: #0073e6;
+      min-width: 30px;
+      text-align: center;
+    }
+
+    .info-text {
+      font-size: 0.95rem;
+      color: #333;
+    }
+
+    .info-text strong {
+      display: block;
+      color: #000;
+      margin-bottom: 3px;
+    }
+
+   
+    @media (max-width: 600px) {
+      .contact-section {
+        padding: 20px;
+      }
+    }
+  </style>
+ 
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <div class="contact-section">
+    <h2>Contact Me</h2>
+
+    <div class="contact-info">
+      <div class="info-box">
+        <i class="fas fa-envelope"></i>
+        <div class="info-text">
+          <strong>Email</strong>
+          malathixib@gmail.com
+        </div>
+      </div>
+
+      <div class="info-box">
+        <i class="fas fa-phone"></i>
+        <div class="info-text">
+          <strong>Phone</strong>
+          +91 6382908892
+        </div>
+      </div>
+
+      <div class="info-box">
+        <i class="fas fa-map-marker-alt"></i>
+        <div class="info-text">
+          <strong>Address</strong>
+          123, Irundhai, Kallakurichi, India
+        </div>
+      </div>
+
+      <div class="info-box">
+        <i class="fas fa-globe"></i>
+        <div class="info-text">
+          <strong>Website</strong>
+          www.myportfolio.com
+        </div>
+      </div>
+
+      <div class="info-box">
+        <i class="fab fa-linkedin"></i>
+        <div class="info-text">
+          <strong>LinkedIn</strong>
+          linkedin.com/in/username
+        </div>
+      </div>
+
+      <div class="info-box">
+        <i class="fab fa-github"></i>
+        <div class="info-text">
+          <strong>GitHub</strong>
+          github.com/username
+        </div>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
